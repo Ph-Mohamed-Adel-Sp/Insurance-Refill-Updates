@@ -3,7 +3,7 @@
   "productId": "InsuranceRefill.Desktop.GoogleDrive",
   "track": "google-drive",
   "latestVersion": "2.1.8",
-  "publishedAt": "2026-12-14T17:29:33.9698142Z",
+  "publishedAt": "2026-12-14T18:16:00.9062389Z",
   "patches": [
     {
       "fromVersion": "2.0.11",
@@ -316,8 +316,8 @@
       "toVersion": "2.1.8",
       "fileName": "InsuranceRefill-Patch-GoogleDrive-2.1.7-to-2.1.8.zip",
       "downloadUrl": "https://raw.githubusercontent.com/Ph-Mohamed-Adel-Sp/Insurance-Refill-Updates/main/google-drive/stable/packages/InsuranceRefill-Patch-GoogleDrive-2.1.7-to-2.1.8.zip",
-      "sizeBytes": 624646,
-      "sha256": "d9c8403e460b827e6fa01132b5468eadd4da0aa8621a76d7220ec00ffe0b41d6",
+      "sizeBytes": 624631,
+      "sha256": "3a62df76b04fc2a1c6065130b11643939e4ff4e871612ff34a7fcd9f75b037eb",
       "minimumUpdaterVersion": "2.1.0"
     },
     {
@@ -325,17 +325,17 @@
       "toVersion": "2.1.8",
       "fileName": "InsuranceRefill-Patch-GoogleDrive-2.0.13-to-2.1.8.zip",
       "downloadUrl": "https://raw.githubusercontent.com/Ph-Mohamed-Adel-Sp/Insurance-Refill-Updates/main/google-drive/stable/packages/InsuranceRefill-Patch-GoogleDrive-2.0.13-to-2.1.8.zip",
-      "sizeBytes": 2117361,
-      "sha256": "cf6b271e11a2a7a10d6668aabdf1f04990d191dec7fc604a06b5977dc1510135",
+      "sizeBytes": 2117343,
+      "sha256": "ff5ea1a0814a479fbe290745750100eae5bc07aa4d4890ee5980ddcad3edfd63",
       "minimumUpdaterVersion": "2.1.0"
     }
   ],
   "coordinator": {
-    "version": "2.1.8",
-    "fileName": "Insurance-Branch-Coordinator-2.1.8.zip",
-    "downloadUrl": "https://raw.githubusercontent.com/Ph-Mohamed-Adel-Sp/Insurance-Refill-Updates/main/google-drive/stable/coordinator/Insurance-Branch-Coordinator-2.1.8.zip",
-    "sizeBytes": 9527,
-    "sha256": "9f23a45ca02545b65b2793a9a31961fd402b6b6dbd10b6c3d778e6471617674c",
+    "version": "2.1.9",
+    "fileName": "Insurance-Branch-Coordinator-2.1.9.zip",
+    "downloadUrl": "https://raw.githubusercontent.com/Ph-Mohamed-Adel-Sp/Insurance-Refill-Updates/main/google-drive/stable/coordinator/Insurance-Branch-Coordinator-2.1.9.zip",
+    "sizeBytes": 9873,
+    "sha256": "44115206262825003699c6c83afd77e19623302853812a6af07391813a244fe9",
     "deploymentId": "AKfycbyJMimksmWQIh418P7CKnNsBhCSqVwO0eqss9nIZ4q4iH3ebdeH0kFpoxHzH0sYoDBL",
     "deploymentMode": "update-existing-api-executable"
   }
