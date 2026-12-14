@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "productId": "InsuranceRefill.Desktop.GoogleDrive",
   "track": "google-drive",
-  "latestVersion": "2.1.4",
-  "publishedAt": "2026-12-14T02:01:00.2661908Z",
+  "latestVersion": "2.1.5",
+  "publishedAt": "2026-12-14T13:57:01.8828575Z",
   "patches": [
     {
       "fromVersion": "2.0.11",
@@ -256,6 +256,24 @@
       "sizeBytes": 2116725,
       "sha256": "a2dacbcdefc5a639ecffab4381353a2439665978e6b2e185e1e2c5b95fe85f36",
       "minimumUpdaterVersion": "2.1.0"
+    },
+    {
+      "fromVersion": "2.1.4",
+      "toVersion": "2.1.5",
+      "fileName": "InsuranceRefill-Patch-GoogleDrive-2.1.4-to-2.1.5.zip",
+      "downloadUrl": "https://raw.githubusercontent.com/Ph-Mohamed-Adel-Sp/Insurance-Refill-Updates/main/google-drive/stable/packages/InsuranceRefill-Patch-GoogleDrive-2.1.4-to-2.1.5.zip",
+      "sizeBytes": 624994,
+      "sha256": "2c3f3df72754f999b039b5279c9f7e60edaee211162f22543f04b16a8754e212",
+      "minimumUpdaterVersion": "2.1.0"
+    },
+    {
+      "fromVersion": "2.0.13",
+      "toVersion": "2.1.5",
+      "fileName": "InsuranceRefill-Patch-GoogleDrive-2.0.13-to-2.1.5.zip",
+      "downloadUrl": "https://raw.githubusercontent.com/Ph-Mohamed-Adel-Sp/Insurance-Refill-Updates/main/google-drive/stable/packages/InsuranceRefill-Patch-GoogleDrive-2.0.13-to-2.1.5.zip",
+      "sizeBytes": 2117711,
+      "sha256": "647083c7e7bc9c9151de610a1195e8e1ea46ffee7125f829cd2f842543621976",
+      "minimumUpdaterVersion": "2.1.0"
     }
   ],
   "coordinator": {
@@ -263,7 +281,7 @@
     "fileName": "Insurance-Branch-Coordinator-2.1.2.zip",
     "downloadUrl": "https://raw.githubusercontent.com/Ph-Mohamed-Adel-Sp/Insurance-Refill-Updates/main/google-drive/stable/coordinator/Insurance-Branch-Coordinator-2.1.2.zip",
     "sizeBytes": 8184,
-    "sha256": "61d9d67888468ce117e0f779794e3dd855259ad772f21961d450be8b3e0e0b51",
+    "sha256": "f8c90a077202d309ce7becc4cf4627f65e526277062f63bb43898b24fa96e05e",
     "deploymentId": "AKfycbyJMimksmWQIh418P7CKnNsBhCSqVwO0eqss9nIZ4q4iH3ebdeH0kFpoxHzH0sYoDBL",
     "deploymentMode": "update-existing-api-executable"
   }
