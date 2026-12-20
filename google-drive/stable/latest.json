@@ -3,7 +3,7 @@
   "productId": "InsuranceRefill.Desktop.GoogleDrive",
   "track": "google-drive",
   "latestVersion": "2.1.26",
-  "publishedAt": "2026-12-20T09:47:14.5117194Z",
+  "publishedAt": "2026-12-20T10:23:55.8949563Z",
   "patches": [
     {
       "fromVersion": "2.0.11",
@@ -370,8 +370,8 @@
       "toVersion": "2.1.26",
       "fileName": "InsuranceRefill-Patch-GoogleDrive-2.1.25-to-2.1.26.zip",
       "downloadUrl": "https://raw.githubusercontent.com/Ph-Mohamed-Adel-Sp/Insurance-Refill-Updates/desktop-2.1.22-update-channel/google-drive/stable/packages/InsuranceRefill-Patch-GoogleDrive-2.1.25-to-2.1.26.zip",
-      "sizeBytes": 772283,
-      "sha256": "c94b6f73cef5a2d811e604494c538a45894e4b8bc5e27a1a83c068b91035bcca",
+      "sizeBytes": 772303,
+      "sha256": "91bc459ba0bebd00fc9975b6f0c7039b86a3484d6234bcb70b82b90a4740dd59",
       "minimumUpdaterVersion": "2.1.0"
     }
   ],
